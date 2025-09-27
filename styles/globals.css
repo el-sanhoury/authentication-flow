@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+html,body,#__next{height:100%}
+body{font-family:Poppins, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0; background:#fff; color:#020202}
+/* a{color:#0366d6} */
